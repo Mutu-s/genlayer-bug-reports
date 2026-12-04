@@ -1,0 +1,92 @@
+{
+ "genvm": "v0.6.0-rc17",
+ "ports": {
+  "module": 57297,
+  "mock_backend": 51003
+ },
+ "prompt_filtered": {
+  "sent": "ab c d",
+  "ok": true
+ },
+ "template": {
+  "tag_chars_removed": true,
+  "escaped": true,
+  "rule7": true,
+  "header": true
+ },
+ "rotation": {
+  "models_seen": {
+   "deepseek/deepseek-v3.2": 37,
+   "qwen/qwen3-235b-a22b-2507": 45,
+   "anthropic/claude-haiku-4.5": 43,
+   "moonshotai/kimi-k2-0905": 44,
+   "z-ai/glm-5": 31
+  },
+  "deterministic_same_prompt": true,
+  "failing_model_never_first_choice_note": "the always-503 model is priority 0 and not in the pool"
+ },
+ "fallback": {
+  "picked_model_failed_with_503": "anthropic/claude-haiku-4.5",
+  "tried_in_order": [
+   "anthropic/claude-haiku-4.5",
+   "openai/always-503",
+   "deepseek/deepseek-v3.2"
+  ],
+  "answered_ok": true,
+  "next_model_used": "openai/always-503"
+ },
+ "secret": {
+  "exists": true,
+  "size": 32,
+  "mode": "0o600",
+  "unchanged_after_restart": true
+ },
+ "restart_same_choices": true,
+ "other_validator_differs": 34,
+ "stock_script_template": {
+  "tag_chars_reach_model": true,
+  "zero_width_reaches_model": true,
+  "hardened": false
+ },
+ "stock_script_prompt": {
+  "sent": "ab c"
+ },
+ "secret_ready_log": [
+  {
+   "level": "info",
+   "audience": "introspector",
+   "target": "genvm_modules::scripting::ctx::dflt",
+   "message": "script_log: greybox-plus: secret ready",
+   "log": {
+    "created_with": "tmp+ln",
+    "origin": "created"
+   },
+   "genvm_id": 0,
+   "file": "src/scripting/ctx/dflt.rs:85",
+   "ts": "1796283243476"
+  },
+  {
+   "level": "info",
+   "audience": "introspector",
+   "target": "genvm_modules::scripting::ctx::dflt",
+   "message": "script_log: greybox-plus: secret ready",
+   "log": {
+    "origin": "file"
+   },
+   "genvm_id": 0,
+   "file": "src/scripting/ctx/dflt.rs:85",
+   "ts": "1796283243477"
+  }
+ ],
+ "log_lines": [
+  "script_log: <none>",
+  "script_log: greybox-plus: hardened templates",
+  "script_log: greybox-plus: ready",
+  "script_log: greybox-plus: secret ready",
+  "script_log: greybox: overloaded, trying next",
+  "script_log: greybox: resolved image chain from meta",
+  "script_log: greybox: resolved text chain from meta",
+  "script_log: greybox: success",
+  "script_log: greybox: using text chain"
+ ]
+}

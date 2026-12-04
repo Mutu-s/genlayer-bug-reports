@@ -1,0 +1,51 @@
+{
+ "conditions": {
+  "chain.rpc": {
+   "consecutive_failures": 0,
+   "last_ok": "2026-12-04T05:22:45Z",
+   "occurrences": 0,
+   "since": "2026-11-27T11:51:27Z",
+   "state": "healthy",
+   "updated_at": "2026-12-04T05:22:45Z"
+  },
+  "chain.sync": {
+   "consecutive_failures": 0,
+   "last_ok": "2026-12-04T05:22:45Z",
+   "occurrences": 0,
+   "since": "2026-11-27T11:51:27Z",
+   "state": "healthy",
+   "updated_at": "2026-12-04T05:22:45Z"
+  },
+  "genvm.llm": {
+   "consecutive_failures": 0,
+   "last_ok": "2026-11-27T11:50:48Z",
+   "occurrences": 0,
+   "since": "2026-11-27T11:50:48Z",
+   "state": "healthy",
+   "updated_at": "2026-11-27T11:50:48Z"
+  },
+  "genvm.web": {
+   "consecutive_failures": 0,
+   "last_ok": "2026-11-27T11:50:48Z",
+   "occurrences": 0,
+   "since": "2026-11-27T11:50:48Z",
+   "state": "healthy",
+   "updated_at": "2026-11-27T11:50:48Z"
+  },
+  "submission.ledger": {
+   "consecutive_failures": 0,
+   "last_ok": "2026-11-27T11:50:37Z",
+   "occurrences": 0,
+   "since": "2026-11-27T11:50:37Z",
+   "state": "healthy",
+   "updated_at": "2026-11-27T11:50:37Z"
+  }
+ },
+ "genvm_version": "v0.6.0-rc17",
+ "network": "clarke",
+ "node_version": "v0.6.1",
+ "protocol_version": "v0.6.0",
+ "status": "healthy",
+ "validator_address": "0x<redacted-operator-address>",
+ "validator_moniker": "<redacted>"
+}
